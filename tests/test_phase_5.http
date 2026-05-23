@@ -1,0 +1,52 @@
+### 分享文件
+POST http://localhost/share
+Content-Type: application/json
+
+{
+  "token": "token_1_demo_user",
+  "file_db_id": 1
+}
+
+### 转存共享文件
+POST http://localhost/transfer
+Content-Type: application/json
+
+{
+  "token": "token_1_demo_user",
+  "share_code": "share_1"
+}
+
+### 初始化分片上传
+POST http://localhost/chunks/init
+Content-Type: application/json
+
+{
+  "token": "token_1_demo_user",
+  "filename": "video.mp4",
+  "md5": "md5_video_001",
+  "file_size": 4096,
+  "total_chunks": 2
+}
+
+### 上传分片
+POST http://localhost/chunks/upload
+Content-Type: application/json
+
+{
+  "token": "token_1_demo_user",
+  "upload_id": "upload_md5_video_001_2",
+  "chunk_index": 0,
+  "file_content": "chunk-0"
+}
+
+### 合并分片
+POST http://localhost/chunks/finish
+Content-Type: application/json
+
+{
+  "token": "token_1_demo_user",
+  "upload_id": "upload_md5_video_001_2"
+}
+
+### 排行榜
+GET http://localhost/top-files

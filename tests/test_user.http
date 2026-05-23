@@ -1,0 +1,6 @@
+### 注册
+POST http://localhost/register
+
+### 登录
+POST http://localhost/login
+

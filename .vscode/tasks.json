@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build-fastdfs-demo",
+            "type": "shell",
+            "command": "E:\\AppData\\MSYS2\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-std=c++17",
+                "-g",
+                "-Isrc",
+                "-ID:/Java/mysql/mysql-8.0.37-winx64/include",
+                "src/main.cpp",
+                "src/router.cpp",
+                "src/http/response.cpp",
+                "src/handlers/user_handler.cpp",
+                "src/handlers/file_handler.cpp",
+                "src/services/user_service.cpp",
+                "src/services/file_service.cpp",
+                "src/storage/db/db_config.cpp",
+                "src/storage/db/db.cpp",
+                "src/storage/redis/redis_client.cpp",
+                "src/storage/fastdfs/fastdfs_client.cpp",
+                "src/storage/db/mysql_repository.cpp",
+                "-LD:/Java/mysql/mysql-8.0.37-winx64/lib",
+                "-lmysql",
+                "-o",
+                "fastdfs_demo.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

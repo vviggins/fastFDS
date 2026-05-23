@@ -1,0 +1,6 @@
+### 文件列表
+GET http://localhost/files
+
+### 文件上传
+POST http://localhost/files
+

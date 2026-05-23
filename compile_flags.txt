@@ -1,0 +1,3 @@
+-std=c++17
+-Isrc
+-ID:/Java/mysql/mysql-8.0.37-winx64/include

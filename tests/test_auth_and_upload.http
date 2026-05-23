@@ -1,0 +1,36 @@
+### 注册
+POST http://localhost/register
+Content-Type: application/json
+
+{
+  "username": "demo_user",
+  "password_hash": "123456_hash"
+}
+
+### 登录
+POST http://localhost/login
+Content-Type: application/json
+
+{
+  "username": "demo_user",
+  "password_hash": "123456_hash"
+}
+
+### 上传
+POST http://localhost/files
+Content-Type: application/json
+
+{
+  "token": "token_1_demo_user",
+  "filename": "demo.txt",
+  "md5": "md5_demo_001",
+  "file_size": 1024
+}
+
+### 查询文件列表
+GET http://localhost/files
+Content-Type: application/json
+
+{
+  "token": "token_1_demo_user"
+}
